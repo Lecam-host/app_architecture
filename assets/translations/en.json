@@ -1,0 +1,12 @@
+{
+    "app_name": "Architecture App",
+    "welcome": "Welcome",
+    "login": "Login",
+    "email": "Email",
+    "password": "Password",
+    "sign_in": "Sign In",
+    "loading": "Loading...",
+    "error_occurred": "An error occurred",
+    "invalid_credentials": "Invalid credentials",
+    "network_error": "Network error. Please check your connection."
+}
